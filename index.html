@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Leniwiec - punk rock, reggae i ska z Jeleniej Góry | oficjalna strona zespołu</title>
+<meta name="description" content="Leniwiec - zespół punk rock, reggae, ska i folk z Jeleniej Góry, gra od 1994 roku. Koncerty, nowa płyta Świat nie jest gotowy na Polskę, teledyski, dyskografia i sklepik z merchem.">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/hero-m-640.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-640.webp 640w" imagesizes="100vw" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1280.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1280.webp 1280w" imagesizes="100vw" media="(min-width:900px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/anton-rdzen.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/archivo4-rdzen.woff2" crossorigin>
+<style>
+@font-face{font-family:"Anton";font-weight:400;font-display:swap;src:url(fonts/anton-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
+@font-face{font-family:"Anton";font-weight:400;font-display:swap;src:url(fonts/anton-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Archivo";font-weight:400;font-display:swap;src:url(fonts/archivo4-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
+@font-face{font-family:"Archivo";font-weight:400;font-display:swap;src:url(fonts/archivo4-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Archivo";font-weight:600;font-display:swap;src:url(fonts/archivo6-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
+@font-face{font-family:"Archivo";font-weight:600;font-display:swap;src:url(fonts/archivo6-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Courier Prime";font-weight:700;font-display:swap;src:url(fonts/courier-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
+@font-face{font-family:"Courier Prime";font-weight:700;font-display:swap;src:url(fonts/courier-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--ink:#0B0B0B;--ink2:#141414;--org:#EE5A00;--org2:#FF6A10;--mus:#D9B50B;--bez:#E4CCAE;--gr:#EEF0F2;--w:#fff;--pad:clamp(16px,4vw,64px);--max:1760px;--hdr:64px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hdr);-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:#EDEDED;font:400 17px/1.6 "Archivo",system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(100% - 2*var(--pad),var(--max));margin-inline:auto}
+h1,h2,h3{font-family:"Anton",Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:.005em}
+h2{font-size:clamp(44px,6.4vw,104px)}
+.mono{font-family:"Courier Prime",ui-monospace,monospace;font-weight:700}
+/* poszarpana krawedz - motyw z ramek banerow zespolu */
+.torn{position:relative}
+.torn::before{content:"";position:absolute;left:0;right:0;top:-17px;height:18px;background:inherit;-webkit-mask:url(img/torn.svg) 0 0/600px 18px repeat-x;mask:url(img/torn.svg) 0 0/600px 18px repeat-x;pointer-events:none;z-index:2}
+.btn{display:inline-flex;align-items:center;gap:.6em;font:400 clamp(19px,1.5vw,22px)/1 "Anton",sans-serif;letter-spacing:.02em;text-decoration:none;background:var(--org);color:#0B0B0B;padding:17px 26px 16px;clip-path:polygon(0 4%,3% 0,97% 6%,100% 0,99% 52%,100% 100%,60% 95%,2% 100%,0 60%);transition:background .2s,transform .2s}
+.btn:hover{background:var(--org2);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.btn.dark{background:#0B0B0B;color:var(--w)}
+.btn.dark:hover{background:#2a2a2a}
+.btn.sm{font-size:18px;padding:13px 20px 12px}
+/* naglowek */
+.hdr{position:sticky;top:0;z-index:50;height:var(--hdr);background:#0B0B0B;border-bottom:1px solid #222}
+.hdr .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:block;color:var(--bez);width:clamp(150px,13vw,200px);line-height:0}
+.logo svg{width:100%;height:auto}
+.nav{display:flex;gap:clamp(14px,1.8vw,34px);align-items:center}
+.nav a{font:400 19px/1 "Anton",sans-serif;letter-spacing:.03em;text-decoration:none;color:#D8D8D8;padding:8px 0;position:relative}
+.nav a:hover{color:#fff}
+.nav a.on{color:var(--org)}
+.nav a.on::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--org);clip-path:polygon(0 30%,100% 0,98% 100%,2% 80%)}
+.soc{display:flex;gap:14px;font-size:14px;font-weight:600}
+.soc a{text-decoration:none;color:#9a9a9a}
+.soc a:hover{color:#fff}
+.burger{display:none;width:48px;height:48px;align-items:center;justify-content:center;margin-right:-10px}
+.burger span,.burger span::before,.burger span::after{display:block;width:26px;height:3px;background:#fff;position:relative;transition:transform .25s,background .25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-8px}.burger span::after{top:8px}
+.menu-open .burger span{background:transparent}
+.menu-open .burger span::before{transform:translateY(8px) rotate(45deg)}
+.menu-open .burger span::after{transform:translateY(-8px) rotate(-45deg)}
+/* hero */
+.hero{position:relative;background:var(--ink);overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(46px,4.9vw,96px);color:#fff}
+.hero h1 small{display:block;font:600 clamp(17px,1.35vw,22px)/1.4 "Archivo",sans-serif;color:var(--bez);letter-spacing:0;margin-top:18px;max-width:34em}
+.hero .lead{margin-top:14px;max-width:32em;color:#cfcfcf;font-size:clamp(16px,1.15vw,19px)}
+.hero .btn{margin-top:28px}
+.next-gig{margin-top:22px;font-size:15px;color:#bdbdbd}
+.next-gig b{color:#fff;font-weight:600}
+@media (min-width:900px){
+ .hero{height:max(600px,calc(100svh - var(--hdr)))}
+ .hero-img{position:absolute;inset:0}
+ .hero-img img{object-position:32% 0}
+ .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,11,0) 30%,rgba(11,11,11,.55) 52%,rgba(11,11,11,.92) 72%),linear-gradient(0deg,rgba(11,11,11,.7),rgba(11,11,11,0) 30%)}
+ .hero-txt{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-end}
+ .hero-txt>div{width:min(46%,760px);padding-block:40px}
+}
+@media (max-width:899px){
+ .hero-img{height:clamp(250px,calc(100svh - var(--hdr) - 345px),118vw);position:relative}
+ .hero-img img{object-position:50% 12%}
+ .hero-img::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(0deg,#0B0B0B,rgba(11,11,11,0))}
+ .hero-txt{position:relative;z-index:2;margin-top:-34px;padding-bottom:30px}
+ .hero h1 small{margin-top:12px}
+ .hero .btn{margin-top:24px}
+}
+/* koncerty */
+.gigs{padding:clamp(70px,8vw,130px) 0 clamp(70px,8vw,120px)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(30px,4vw,56px)}
+.sec-head p{max-width:36em;color:#bdbdbd}
+.gig{display:grid;grid-template-columns:minmax(180px,250px) 1fr auto;gap:12px 40px;align-items:center;padding:28px 0;border-top:1px solid #2b2b2b}
+.gig:last-of-type{border-bottom:1px solid #2b2b2b}
+.tape{display:inline-block;background:var(--org);color:#0B0B0B;font-size:clamp(22px,2vw,30px);padding:6px 14px 4px;transform:rotate(-2deg);clip-path:polygon(0 8%,4% 0,50% 6%,96% 0,100% 10%,98% 55%,100% 92%,55% 100%,3% 94%,1% 50%)}
+.gig h3{font-size:clamp(36px,3.6vw,60px);color:#fff}
+.gig .where{color:#d4d4d4;margin-top:6px}
+.gig .with{color:#9b9b9b;font-size:15px;margin-top:2px}
+.gig a.ev{font:600 15px/1 "Archivo";color:#fff;text-decoration:none;border:2px solid #444;padding:14px 18px;white-space:nowrap;transition:border-color .2s,color .2s}
+.gig a.ev:hover{border-color:var(--org);color:var(--org)}
+.past{margin-top:44px}
+.past h3{font:600 15px/1.4 "Archivo";color:#8d8d8d;margin-bottom:14px}
+.past ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.past li{font-size:14px;color:#a8a8a8;border:1px solid #2e2e2e;padding:7px 11px}
+.past li span{font-family:"Courier Prime",monospace;font-weight:700;color:#d0d0d0;margin-right:6px}
+.newsl{margin-top:34px;color:#9b9b9b;font-size:15px}
+/* plyta */
+.album{background:var(--mus);color:#0B0B0B;padding:clamp(70px,8vw,130px) 0}
+.album .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,5vw,90px);align-items:start}
+.album .cover{position:relative;box-shadow:16px 16px 0 #0B0B0B;max-width:620px}
+.album .cover img{width:100%}
+.album h2{color:#0B0B0B}
+.album .meta{font-size:clamp(20px,1.6vw,24px);margin:18px 0 0}
+.album blockquote{margin:24px 0 0;font-size:clamp(17px,1.25vw,20px);max-width:38em;border-left:6px solid #0B0B0B;padding-left:20px}
+.album blockquote cite{display:block;font-style:normal;font-size:14px;margin-top:8px;opacity:.75}
+.tracks{list-style:none;columns:2;column-gap:40px;margin-top:30px;font-size:16px;counter-reset:t}
+.tracks li{counter-increment:t;break-inside:avoid;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.22)}
+.tracks li::before{content:counter(t,decimal-leading-zero);font-family:"Courier Prime",monospace;font-weight:700;margin-right:12px}
+.buy{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;align-items:center}
+.buy .note{font-size:14px;width:100%;opacity:.8}
+.album .full{margin-top:34px;max-width:620px}
+/* teledyski */
+.vids{background:var(--ink2);padding:clamp(70px,8vw,130px) 0}
+.strip-wrap{position:relative;width:min(100% - 2*clamp(16px,3vw,56px),1840px);margin-inline:auto}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*18px)/4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;cursor:grab}
+.strip::-webkit-scrollbar{display:none}
+.strip.drag{cursor:grabbing;scroll-snap-type:none}
+.strip>*{scroll-snap-align:start}
+@media (max-width:1699px){.strip{grid-auto-columns:calc((100% - 2*18px)/3)}}
+@media (max-width:1279px){.strip{grid-auto-columns:calc((100% - 18px)/2.2)}}
+@media (max-width:760px){.strip{grid-auto-columns:84%;gap:12px}}
+.arr{display:flex;gap:10px}
+.arr button{width:52px;height:52px;border:2px solid #444;display:flex;align-items:center;justify-content:center;transition:border-color .2s,opacity .2s}
+.arr button:hover{border-color:var(--org)}
+.arr button:disabled{opacity:.3;cursor:default}
+.arr svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:3}
+.yt{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.yt button{position:absolute;inset:0;width:100%}
+.yt img{width:100%;height:100%;object-fit:cover;transition:transform .4s,filter .3s;filter:saturate(.9)}
+.yt button:hover img{transform:scale(1.04);filter:saturate(1.1)}
+.yt .play{position:absolute;left:16px;bottom:16px;width:58px;height:42px;background:var(--org);clip-path:polygon(0 6%,6% 0,96% 4%,100% 50%,96% 96%,4% 100%,0 60%);display:flex;align-items:center;justify-content:center}
+.yt .play::after{content:"";border-left:16px solid #0B0B0B;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcap{padding:12px 2px 0}
+.vcap b{font:400 23px/1.1 "Anton";color:#fff;display:block;letter-spacing:.01em}
+.vcap span{font-size:14px;color:#9a9a9a}
+.vids .yt-link{margin-top:30px;color:#bdbdbd;font-size:15px}
+/* zespol */
+.band{background:var(--w);color:#0B0B0B;padding:clamp(70px,8vw,130px) 0}
+.band .intro{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(30px,5vw,90px);align-items:center}
+.band .photo{position:relative}
+.band .photo img{width:100%}
+.band .photo figcaption{font-size:13px;color:#666;margin-top:8px}
+.band .intro p{font-size:clamp(17px,1.25vw,20px);margin-top:18px;max-width:34em}
+.band .quote{font:400 clamp(26px,2.4vw,40px)/1.15 "Anton";margin-top:26px;color:#0B0B0B}
+.band .quote::before{content:"„"}.band .quote::after{content:"”"}
+.members{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(50px,6vw,90px);border-top:3px solid #0B0B0B}
+@media (min-width:1700px){.members{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.mem{padding:26px 26px 30px 0;border-bottom:1px solid #d9d9d9}
+.mem h3{font-size:clamp(40px,3.4vw,58px);color:#0B0B0B}
+.mem h3 em{font-style:normal;color:var(--org)}
+.mem .who{font-weight:600;margin-top:4px}
+.mem .role{font-size:15px;color:#444;margin-top:2px}
+.mem .since{font-size:14px;margin-top:10px}
+.mem .since b{font-family:"Courier Prime",monospace;background:#0B0B0B;color:#fff;padding:2px 7px;margin-left:4px}
+.mem p.trait{font-size:15px;color:#333;margin-top:12px;max-width:30em}
+.band .dl{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 28px;font-weight:600}
+/* sklepik */
+.shop{background:var(--ink);padding:clamp(70px,8vw,130px) 0}
+.card{background:#1a1a1a}
+.card button{display:block;width:100%;text-align:left}
+.card .im{aspect-ratio:4/3;overflow:hidden;background:#222}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card .im.contain{background:#f4f4f4}
+.card .im.contain img{object-fit:contain}
+.card button:hover img{transform:scale(1.04)}
+.card .ct{padding:16px 18px 20px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.card h3{font:600 16px/1.35 "Archivo";color:#fff}
+.card .pr{font:400 26px/1 "Anton";color:var(--org);white-space:nowrap}
+.order{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;color:#bdbdbd;font-size:15px}
+.order b{display:block;color:#fff;font:400 22px/1.1 "Anton";margin-bottom:6px;letter-spacing:.01em}
+.order a{color:#fff}
+/* dyskografia */
+.disco{background:var(--gr);color:#0B0B0B;padding:clamp(70px,8vw,130px) 0}
+.disco .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:clamp(18px,2vw,32px)}
+@media (min-width:1700px){.disco .grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
+.rec .c{aspect-ratio:1;background:#0B0B0B;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:8px 8px 0 #0B0B0B}
+.rec .c img{width:100%;height:100%;object-fit:cover}
+.rec .c img.tall{width:auto;height:100%;object-fit:contain}
+.rec h3{font-size:clamp(24px,1.9vw,30px);margin-top:20px}
+.rec p{font-size:14px;color:#444;margin-top:4px}
+.rec p .mono{color:#0B0B0B}
+/* kontakt */
+.contact{background:var(--org);color:#0B0B0B;padding:clamp(70px,8vw,130px) 0}
+.contact .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(30px,5vw,90px)}
+.contact h2{color:#0B0B0B}
+.contact .big{font:400 clamp(34px,3.6vw,62px)/1.05 "Anton";text-decoration:none;display:inline-block;margin-top:10px}
+.contact .big:hover{text-decoration:underline;text-decoration-thickness:3px}
+.contact .who{font-size:clamp(18px,1.4vw,22px);margin-top:22px;font-weight:600}
+.contact small{display:block;font-size:15px;margin-top:6px}
+.contact ul{list-style:none;margin-top:14px}
+.contact li{border-top:2px solid #0B0B0B}
+.contact li:last-child{border-bottom:2px solid #0B0B0B}
+.contact li a{display:flex;justify-content:space-between;align-items:center;padding:16px 2px;text-decoration:none;font:400 clamp(22px,1.8vw,28px)/1 "Anton"}
+.contact li a span{font:600 14px/1 "Archivo"}
+.contact li a:hover{background:#0B0B0B;color:var(--org);padding-inline:14px}
+.contact li a{transition:padding .2s,background .2s,color .2s}
+.contact h3{font:600 15px/1.4 "Archivo";margin-top:34px}
+/* stopka */
+.ftr{background:var(--ink);padding:56px 0 34px;color:#a8a8a8;font-size:15px}
+.ftr .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+.ftr .logo{width:180px}
+.ftr nav{display:flex;flex-wrap:wrap;gap:10px 24px}
+.ftr nav a{text-decoration:none;color:#cfcfcf}
+.ftr nav a:hover{color:var(--org)}
+.ftr .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;margin-top:34px;padding-top:22px;border-top:1px solid #262626;font-size:14px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;flex-direction:column}
+.lb.on{display:flex}
+.lb img{max-width:min(94vw,1200px);max-height:80vh;width:auto;height:auto}
+.lb p{color:#ddd;margin-top:14px;font-size:15px;text-align:center;padding:0 60px}
+.lb .x,.lb .pv,.lb .nx{position:absolute;width:54px;height:54px;color:#fff;font:400 30px/1 "Archivo";display:flex;align-items:center;justify-content:center}
+.lb .x{top:10px;right:10px}.lb .pv{left:6px;top:50%;transform:translateY(-50%)}.lb .nx{right:6px;top:50%;transform:translateY(-50%)}
+/* mobile */
+@media (max-width:1180px){
+ .soc{display:none}
+}
+@media (max-width:980px){
+ .burger{display:flex}
+ .nav{position:fixed;top:var(--hdr);left:0;right:0;bottom:0;background:#0B0B0B;flex-direction:column;align-items:flex-start;gap:0;padding:18px var(--pad) 40px;transform:translateX(100%);transition:transform .3s;overflow-y:auto}
+ .menu-open .nav{transform:none}
+ .nav a{font-size:40px;padding:12px 0;width:100%;border-bottom:1px solid #222}
+ .nav a.on::after{display:none}
+ .nav .soc-m{display:flex;gap:22px;margin-top:26px;font-size:16px;font-weight:600}
+ .nav .soc-m a{font:600 16px/1 "Archivo";border:0;width:auto;color:#bdbdbd}
+ .album .grid,.band .intro,.contact .grid{grid-template-columns:1fr}
+ .album .cover{max-width:440px;box-shadow:10px 10px 0 #0B0B0B}
+ .order{grid-template-columns:1fr}
+}
+@media (min-width:981px){.nav .soc-m{display:none}}
+@media (max-width:760px){
+ body{font-size:16px}
+ .gig{grid-template-columns:1fr;gap:10px;padding:24px 0}
+ .gig a.ev{justify-self:start;margin-top:6px}
+ .tracks{columns:1}
+ .members{grid-template-columns:1fr 1fr}
+ .mem{padding:20px 14px 22px 0}
+ .mem p.trait{display:none}
+ .disco .grid{grid-template-columns:1fr 1fr;gap:26px 18px}
+ .rec .c{box-shadow:6px 6px 0 #0B0B0B}
+ .sec-head .arr{display:none}
+ .ftr .bot{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hdr">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Leniwiec - strona główna"><svg role="img" aria-label="Leniwiec" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2019 363"><path fill="currentColor" fill-rule="evenodd" d="M486 261 477 262 465 271 458 290 433 311 422 327 405 331 404 335 409 341 409 345 401 353 408 358 409 362 434 362 436 351 442 347 446 347 455 355 468 347 471 347 478 354 487 349 489 345 489 266ZM218 263 211 259 203 261 197 278 195 293 183 318 160 337 152 351 138 350 140 362 208 361 217 343 224 335 226 325 228 278ZM2016 222 2013 219 2005 219 2000 222 1992 237 1991 250 1972 261 1959 272 1944 277 1936 269 1932 269 1925 279 1926 288 1938 298 1959 296 1966 284 1979 281 2003 256 2005 251 2003 237 2008 232 2016 231ZM1751 217 1745 217 1732 226 1725 245 1708 258 1690 282 1671 286 1675 300 1667 311 1696 319 1701 309 1710 303 1721 310 1726 310 1733 304 1745 309 1750 309 1753 306 1755 299 1755 224ZM430 156 424 159 420 167 400 183 399 190 403 196 403 201 396 210 396 216 400 217 407 214 410 217 427 254 431 258 439 260 444 256 440 186 441 160 438 156ZM541 152 539 155 540 168 536 176 541 252 534 269 534 277 542 298 538 315 522 333 521 342 527 348 591 347 597 342 593 333 585 323 577 322 571 317 565 304 565 300 573 287 563 280 560 263 551 261 548 258 549 253 557 245 559 234 557 211 553 200 554 185 548 174 548 159 545 153ZM1696 112 1679 130 1667 137 1666 145 1670 156 1661 170 1662 172 1674 171 1693 209 1702 216 1709 216 1711 214 1711 200 1707 169 1707 118 1704 113ZM141 68 128 65 121 67 110 66 101 75 87 69 73 75 41 71 27 81 23 81 15 75 9 75 0 82 0 86 9 91 14 97 19 108 20 117 26 127 26 134 19 148 23 186 14 200 14 207 21 223 24 285 18 294 18 298 27 315 26 326 34 335 26 343 12 349 19 362 122 362 122 350 129 341 129 327 117 303 120 291 116 278 120 268 119 247 127 237 127 233 121 223 122 192 117 182 119 166 113 158 118 142 118 135 114 127 114 113 118 98 125 91 134 87 142 72ZM409 59 407 68 411 81 423 84 435 95 445 96 450 115 459 132 463 136 472 134 483 112 482 86 474 77 473 56 470 53 451 56 433 53 422 58ZM510 59 508 62 509 67 514 72 517 80 535 94 539 108 551 124 555 137 569 147 597 207 616 226 625 239 627 254 639 255 642 258 643 275 657 293 660 301 673 314 677 335 679 337 688 336 698 347 707 348 749 334 753 328 754 318 747 306 747 298 753 290 753 283 746 269 740 242 740 231 720 207 719 199 724 194 736 199 741 197 741 135 748 128 742 100 749 91 759 88 760 79 770 66 768 54 764 51 757 51 750 58 732 53 694 54 689 60 691 68 714 88 717 101 724 111 723 128 728 142 719 156 723 166 723 176 717 184 702 181 692 170 687 151 670 126 655 114 656 96 642 89 631 66 624 58 616 57 602 61 592 52 583 55 550 58 535 52 525 52ZM525 59 530 62 527 69 523 66ZM350 47 331 56 283 64 264 60 253 53 248 55 245 60 246 64 254 70 255 82 261 85 270 85 275 92 276 151 270 167 275 179 277 247 280 272 280 291 276 302 276 310 282 320 283 329 275 332 270 342 276 352 286 356 289 362 304 362 309 358 356 355 367 350 374 350 378 345 378 327 388 307 388 299 379 286 376 277 373 231 374 199 372 191 377 182 377 177 368 144 370 115 362 102 362 96 368 85 367 65 364 58ZM814 44 811 47 810 54 824 66 826 79 837 80 841 85 830 103 835 118 835 129 833 134 826 140 824 151 833 167 838 193 838 217 834 237 849 246 848 250 831 265 833 275 840 281 842 286 842 300 838 306 829 309 826 320 819 330 819 335 828 342 904 334 950 338 955 335 957 327 945 313 946 295 943 291 929 285 924 279 930 270 932 261 931 198 927 189 927 182 930 171 929 139 932 127 930 110 933 104 933 97 925 86 925 80 932 65 941 55 941 47 930 36 900 36 893 38 883 34 868 36 853 34 845 40 824 46ZM980 28 971 38 967 47 982 54 980 67 988 86 994 94 994 109 1000 127 1003 149 1014 178 1027 196 1028 212 1056 295 1055 312 1058 327 1061 330 1076 330 1101 326 1129 288 1131 269 1125 247 1131 215 1135 210 1152 225 1157 241 1168 253 1165 263 1168 276 1166 291 1173 310 1182 316 1190 314 1200 324 1213 332 1218 332 1227 317 1230 289 1242 256 1256 242 1256 236 1249 222 1238 218 1236 215 1242 205 1237 188 1242 182 1257 184 1266 167 1268 114 1277 103 1276 92 1280 86 1282 75 1289 66 1292 55 1304 44 1309 33 1308 30 1304 28 1243 32 1236 36 1239 45 1257 56 1262 82 1258 96 1260 110 1252 121 1244 149 1245 167 1239 174 1234 174 1221 168 1227 158 1226 148 1219 135 1210 127 1209 120 1203 112 1207 100 1203 60 1196 49 1191 34 1186 34 1176 42 1165 34 1158 34 1145 40 1143 48 1145 72 1138 86 1139 96 1135 101 1124 105 1118 116 1122 136 1114 144 1110 144 1099 122 1098 104 1089 93 1082 79 1082 71 1098 45 1098 39 1095 36 1011 35 1004 31 993 33 986 28ZM1125 170 1130 177 1128 186 1123 179ZM1118 155 1123 160 1121 165 1116 162ZM1357 26 1355 36 1368 47 1370 60 1380 60 1385 64 1384 71 1374 84 1374 89 1379 97 1380 109 1369 122 1368 130 1378 150 1381 164 1383 188 1379 218 1393 227 1392 233 1376 245 1376 253 1386 266 1386 279 1382 286 1373 291 1370 301 1364 309 1363 316 1365 320 1373 323 1441 315 1468 315 1494 319 1500 314 1501 308 1489 294 1490 277 1486 271 1469 263 1469 258 1476 246 1475 179 1471 164 1474 157 1474 116 1476 109 1474 93 1477 85 1476 75 1469 62 1477 45 1485 35 1486 29 1479 20 1472 17 1436 19 1426 14 1411 18 1398 14 1390 20 1381 21 1369 27ZM1677 13 1674 16 1677 38 1690 40 1702 53 1711 50 1714 54 1715 69 1725 88 1731 91 1739 89 1749 69 1747 40 1739 31 1739 13 1736 10 1696 10 1689 13ZM1862 4 1848 19 1848 32 1845 35 1829 37 1810 62 1807 72 1789 101 1792 117 1787 125 1787 138 1781 144 1779 150 1786 159 1786 183 1792 196 1794 221 1797 229 1805 238 1805 246 1808 249 1817 251 1821 256 1823 265 1838 278 1885 297 1894 306 1897 306 1909 297 1913 286 1907 267 1896 252 1897 235 1891 221 1892 200 1885 184 1888 162 1885 151 1887 132 1884 123 1883 45 1891 31 1904 20 1905 15 1902 10 1892 5 1888 5 1876 12 1867 4ZM1618 3 1614 3 1600 11 1555 19 1535 18 1522 10 1516 10 1512 13 1512 17 1521 25 1523 40 1535 41 1541 48 1542 107 1538 117 1538 128 1541 136 1547 238 1543 259 1548 279 1553 287 1549 289 1542 286 1538 292 1538 302 1543 308 1562 319 1577 313 1618 312 1640 305 1644 300 1644 284 1656 260 1655 254 1642 234 1640 181 1642 159 1639 146 1643 134 1640 112 1634 100 1635 69 1627 55 1634 41 1633 17 1630 12ZM1942 5 1932 18 1932 22 1947 30 1957 45 1969 55 1977 66 1981 81 1992 86 1990 95 1992 106 1999 112 2007 111 2018 98 2018 91 2010 75 2011 22 2007 8 1999 1 1987 7 1969 0 1968 8 1964 11 1957 10 1948 4Z"/></svg></a>
+  <nav class="nav" id="nav" aria-label="Menu główne">
+   <a href="#koncerty">Koncerty</a>
+   <a href="#plyta">Nowa płyta</a>
+   <a href="#teledyski">Teledyski</a>
+   <a href="#zespol">Zespół</a>
+   <a href="#sklepik">Sklepik</a>
+   <a href="#dyskografia">Dyskografia</a>
+   <a href="#kontakt">Kontakt</a>
+   <div class="soc-m"><a href="https://www.facebook.com/pages/Leniwiec-official/192098340818064" rel="noopener">Facebook</a><a href="https://www.youtube.com/channel/UCgvgxQpbA0tg7o-bynoIFcQ" rel="noopener">YouTube</a><a href="https://instagram.com/leniwiec_official" rel="noopener">Instagram</a></div>
+  </nav>
+  <div class="soc"><a href="https://www.facebook.com/pages/Leniwiec-official/192098340818064" rel="noopener">FB</a><a href="https://www.youtube.com/channel/UCgvgxQpbA0tg7o-bynoIFcQ" rel="noopener">YT</a><a href="https://instagram.com/leniwiec_official" rel="noopener">IG</a></div>
+  <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Leniwiec">
+ <picture class="hero-img">
+  <source media="(max-width:899px)" srcset="img/hero-m-480.webp 480w, img/hero-m-640.webp 640w" sizes="100vw">
+  <img src="img/hero-1280.webp" srcset="img/hero-960.webp 960w, img/hero-1280.webp 1280w" sizes="100vw" width="1280" height="720" fetchpriority="high" alt="Mucha z Leniwca śpiewa na scenie Pol'and'Rock Festival 2019">
+ </picture>
+ <div class="wrap hero-txt">
+  <div>
+   <h1>Leniwiec. Punk rock, reggae i ska z Jeleniej Góry<small>Gramy od 1994 roku. Na koncertach i na płytach opowiadamy o naszym mieście i Karkonoszach.</small></h1>
+   <a class="btn" href="#koncerty">Najbliższe koncerty</a>
+   <p class="next-gig">Najbliżej: <b>20.11 Lisewo</b>, Jaszczur Music Festival</p>
+  </div>
+ </div>
+</section>
+
+<section class="gigs torn" id="koncerty">
+ <div class="wrap">
+  <div class="sec-head">
+   <h2>Koncerty</h2>
+   <p>Na wszystkich koncertach usłyszycie piosenki z najnowszej płyty i sporo starych szlagierów.</p>
+  </div>
+  <article class="gig">
+   <div><span class="tape mono">20.11.2026</span></div>
+   <div><h3>Lisewo</h3><p class="where">Jaszczur Music Festival</p><p class="with">Leniwiec + Manchester, zespoły konkursowe</p></div>
+   <a class="ev" href="https://www.facebook.com/jaszczurmusicfestival" rel="noopener">Wydarzenie</a>
+  </article>
+  <article class="gig">
+   <div><span class="tape mono">28.11.2026</span></div>
+   <div><h3>Szczecin</h3><p class="where">Pankoteka 8.0, DK Słowianin</p><p class="with">Leniwiec + Podwórkowi Chuligani, Sexbomba, Sedes, Para Wino, Cela Nr 3, TZN Xenna, Gaga Zielone Żabki</p></div>
+   <a class="ev" href="https://www.facebook.com/events/26210234598650200/" rel="noopener">Wydarzenie</a>
+  </article>
+  <article class="gig">
+   <div><span class="tape mono">12.12.2026</span></div>
+   <div><h3>Kalisz</h3><p class="where">Bar94</p><p class="with">Leniwiec + De Łindows, Garażowy Raj</p></div>
+   <a class="ev" href="https://www.facebook.com/events/1548765823660137/" rel="noopener">Wydarzenie</a>
+  </article>
+  <div class="past">
+   <h3>Jesień 2026 za nami</h3>
+   <ul>
+    <li><span>04.09</span>Lądek-Zdrój</li><li><span>05.09</span>Jelenia Góra</li><li><span>08.09</span>Zielona Góra</li><li><span>26.09</span>Makowice</li><li><span>02.10</span>Warszawa</li><li><span>03.10</span>Białystok</li><li><span>09.10</span>Żory</li><li><span>10.10</span>Dukla</li><li><span>16.10</span>Częstochowa</li><li><span>17.10</span>Jarocin</li><li><span>23.10</span>Zabrze</li><li><span>06.11</span>Wrocław</li><li><span>07.11</span>Gdańsk</li><li><span>13.11</span>Opole</li><li><span>14.11</span>Toruń</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="album torn" id="plyta">
+ <div class="wrap grid">
+  <div>
+   <figure class="cover"><img src="img/swiat-540.webp" width="540" height="541" loading="lazy" alt="Okładka płyty Leniwiec - Świat nie jest gotowy na Polskę"></figure>
+   <div class="full yt" data-yt="76xJJyvYWpA" data-title="Świat nie jest gotowy na Polskę - cała płyta"><button aria-label="Odtwórz całą płytę: Świat nie jest gotowy na Polskę"><img src="img/v-76xJJyvYWpA.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div>
+  </div>
+  <div>
+   <h2>Świat nie jest gotowy na Polskę</h2>
+   <p class="meta mono">Premiera 5.12.2025 · Mystic Production · CD, LP, kaseta</p>
+   <blockquote>To swojego rodzaju rozprawa z naszą narodową podświadomością, naszymi traumami, stereotypami i marzeniami. Tym razem, po raz pierwszy w historii Leniwca, także w wersji winylowej.<cite>Leniwiec o nowej płycie</cite></blockquote>
+   <ol class="tracks">
+    <li>Świat nie jest gotowy na Polskę</li><li>Nierozłączni</li><li>SkaLove</li><li>Ogrodnicy</li><li>Czarna tawerna</li><li>Do Edwarda Stachury</li><li>Loch Lomond</li><li>Lawina w Białym Jarze</li><li>Krajka</li><li>Pacyfka</li><li>Architekci</li><li>Józek</li><li>Plecak ucieczkowy</li>
+   </ol>
+   <div class="buy">
+    <a class="btn dark" href="https://mystic.pl/product-pol-82474-Leniwiec-Swiat-nie-jest-gotowy-na-Polske.html" rel="noopener">Zamów CD</a>
+    <a class="btn dark" href="https://mystic.pl/product-pol-82475-Leniwiec-Swiat-nie-jest-gotowy-na-Polske-LP.html" rel="noopener">Zamów winyl</a>
+    <p class="note">U zespołu: CD 45 zł, LP 100 zł, kaseta 40 zł (+ 20 zł wysyłka). Nagranie i wydanie płyty dofinansowało Miasto Jelenia Góra.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="vids torn" id="teledyski">
+ <div class="wrap sec-head">
+  <h2>Teledyski</h2>
+  <div class="arr" data-for="s-vid"><button class="pv" aria-label="Poprzednie"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><button class="nx" aria-label="Następne"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
+ </div>
+ <div class="strip-wrap">
+  <div class="strip" id="s-vid">
+   <div><div class="yt" data-yt="wcpJpObVFvA"><button aria-label="Odtwórz: Plecak ucieczkowy"><img src="img/v-wcpJpObVFvA.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Plecak ucieczkowy</b><span>2026, reż. Robert Czepielewski</span></p></div>
+   <div><div class="yt" data-yt="lkaaObN4sro"><button aria-label="Odtwórz: Nierozłączni"><img src="img/v-lkaaObN4sro.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Nierozłączni</b><span>2026</span></p></div>
+   <div><div class="yt" data-yt="KiMDQi607RA"><button aria-label="Odtwórz: Architekci"><img src="img/v-KiMDQi607RA.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Architekci</b><span>2025</span></p></div>
+   <div><div class="yt" data-yt="LSpMhnvwlzA"><button aria-label="Odtwórz: Świat nie jest gotowy na Polskę"><img src="img/v-LSpMhnvwlzA.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Świat nie jest gotowy na Polskę</b><span>2025</span></p></div>
+   <div><div class="yt" data-yt="-hFegIFjxaU"><button aria-label="Odtwórz: Józek"><img src="img/v--hFegIFjxaU.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Józek</b><span>2025</span></p></div>
+   <div><div class="yt" data-yt="yjFMFQT7fgM"><button aria-label="Odtwórz: Lawina w Białym Jarze"><img src="img/v-yjFMFQT7fgM.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Lawina w Białym Jarze</b><span>2025</span></p></div>
+   <div><div class="yt" data-yt="GDD-PlnAk7k"><button aria-label="Odtwórz: Do Edwarda Stachury"><img src="img/v-GDD-PlnAk7k.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Do Edwarda Stachury</b><span>2025</span></p></div>
+   <div><div class="yt" data-yt="nWuDklExQxI"><button aria-label="Odtwórz: Czarna tawerna"><img src="img/v-nWuDklExQxI.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Czarna tawerna</b><span>2024, tekst Jacek Stęszewski</span></p></div>
+   <div><div class="yt" data-yt="If7HyQf7Bqs"><button aria-label="Odtwórz: Loch Lomond"><img src="img/v-If7HyQf7Bqs.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Loch Lomond</b><span>2024</span></p></div>
+   <div><div class="yt" data-yt="e3ddbE_az-A"><button aria-label="Odtwórz: Mój PRL"><img src="img/v-e3ddbE_az-A.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Mój PRL</b><span>2024</span></p></div>
+   <div><div class="yt" data-yt="fah7sOlWPc4"><button aria-label="Odtwórz: Krzychu, na żywo"><img src="img/v-fah7sOlWPc4.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Krzychu - na żywo</b><span>Pol'and'Rock Festival 2019</span></p></div>
+   <div><div class="yt" data-yt="Tk89zZJ6Rp0"><button aria-label="Odtwórz: cały koncert na Pol'and'Rock Festival 2019"><img src="img/v-Tk89zZJ6Rp0.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Cały koncert</b><span>Pol'and'Rock Festival 2019</span></p></div>
+   <div><div class="yt" data-yt="E3VuPueVn7Y"><button aria-label="Odtwórz: Moje miasto"><img src="img/v-E3VuPueVn7Y.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div><p class="vcap"><b>Moje miasto</b><span>z płyty Raj</span></p></div>
+  </div>
+ </div>
+ <div class="wrap"><p class="yt-link">Wszystkie teledyski i nagrania na żywo: <a href="https://www.youtube.com/channel/UCgvgxQpbA0tg7o-bynoIFcQ" rel="noopener">kanał Leniwiec na YouTube</a></p></div>
+</section>
+
+<section class="band torn" id="zespol">
+ <div class="wrap">
+  <div class="intro">
+   <figure class="photo"><img src="img/zespol-1280.webp" srcset="img/zespol-720.webp 720w, img/zespol-1280.webp 1280w" sizes="(max-width:980px) 92vw, 52vw" width="1280" height="720" loading="lazy" alt="Leniwiec w zimowym plenerze, kadr z teledysku Do Edwarda Stachury"><figcaption>Kadr z teledysku „Do Edwarda Stachury”</figcaption></figure>
+   <div>
+    <h2>Zespół</h2>
+    <p>Punk rock, reggae, ska i folk z Jeleniej Góry. Gramy od 1994 roku. Piosenki o naszym mieście i Karkonoszach, o naszych traumach, stereotypach i marzeniach.</p>
+    <p class="quote">Od ponad trzech dekad opowiadamy o naszym mieście i Karkonoszach. Jesteśmy stąd.</p>
+   </div>
+  </div>
+  <div class="members">
+   <div class="mem"><h3>Mucha</h3><p class="who">Zbyszek Muczyński</p><p class="role">śpiew, gitara, większość tekstów, muzyka, manager</p><p class="since">W Leniwcu od <b>1994</b></p><p class="trait">Kierowca, techniczny, sprzątanie i plany sześcioletnie. Lubi porządek i wie wszystko.</p></div>
+   <div class="mem"><h3>Cyna</h3><p class="who">Paweł Nykiel</p><p class="role">puzon, akordeon, chórki, zamieszanie</p><p class="since">W Leniwcu od <b>1997</b></p><p class="trait">Czasem napisze jakiś hiciarski kawałek. Potrafi przeżyć tydzień o wodzie i makaronie.</p></div>
+   <div class="mem"><h3>Rusek</h3><p class="who">Paweł Wrocławski</p><p class="role">gitara, muzyka, czasem tekst</p><p class="since">W Leniwcu od <b>2008</b></p><p class="trait">Wie, że zagrałeś zły akord, jeszcze zanim wyciągniesz gitarę z futerału.</p></div>
+   <div class="mem"><h3>Winial</h3><p class="who">Wojciech Wiktorski</p><p class="role">bas, chórki, herbata na drogę</p><p class="since">W Leniwcu od <b>1994</b></p><p class="trait">Od początku do 1997 i ponownie od 2011. Hobby: literatura, knajpy, góry i jednak bas.</p></div>
+   <div class="mem"><h3>Leszczu</h3><p class="who">Dawid Leszczyk</p><p class="role">perkusja, harmonijka</p><p class="since">W Leniwcu od <b>2023</b></p><p class="trait">Przyjaźnie milczący. Niby krótko w Leniwcu, a jakby był od zawsze.</p></div>
+   <div class="mem"><h3>Vicia</h3><p class="who">Victoria Wiśniewska</p><p class="role">śpiew, skrzypce, klawisze</p><p class="since">W Leniwcu od <b>2023</b></p><p class="trait">Uśmiecha się i zapala żywym ogniem na samą myśl o graniu muzyki.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="shop torn" id="sklepik">
+ <div class="wrap sec-head">
+  <h2>Sklepik</h2>
+  <div class="arr" data-for="s-shop"><button class="pv" aria-label="Poprzednie"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><button class="nx" aria-label="Następne"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
+ </div>
+ <div class="strip-wrap">
+  <div class="strip" id="s-shop">
+   <div class="card"><button data-lb="img/m-karkonosze-punks-1200.webp" data-cap="Koszulka Karkonosze Punks - 75 zł"><div class="im"><img src="img/m-karkonosze-punks-600.webp" width="600" height="450" loading="lazy" alt="Koszulka Leniwiec Karkonosze Punks, przód i tył"></div><div class="ct"><h3>Koszulka Karkonosze Punks</h3><span class="pr">75 zł</span></div></button></div>
+   <div class="card"><button data-lb="img/m-swiat-koszulka-1200.webp" data-cap="Koszulka Świat nie jest gotowy na Polskę - 69 zł"><div class="im"><img src="img/m-swiat-koszulka-600.webp" width="600" height="450" loading="lazy" alt="Koszulka z Pałacem Kultury, Świat nie jest gotowy na Polskę"></div><div class="ct"><h3>Koszulka Świat nie jest gotowy na Polskę</h3><span class="pr">69 zł</span></div></button></div>
+   <div class="card"><button data-lb="img/m-leniwiec-kolor-1200.webp" data-cap="Koszulka Leniwiec, kolorowy nadruk - 75 zł"><div class="im"><img src="img/m-leniwiec-kolor-600.webp" width="600" height="450" loading="lazy" alt="Koszulka Leniwiec z kolorowym nadrukiem"></div><div class="ct"><h3>Koszulka Leniwiec, kolorowy nadruk</h3><span class="pr">75 zł</span></div></button></div>
+   <div class="card"><button data-lb="img/m-karkonosz-1200.webp" data-cap="Koszulka Karkonosz - 69 zł"><div class="im"><img src="img/m-karkonosz-600.webp" width="600" height="450" loading="lazy" alt="Koszulka Leniwiec z Karkonoszem"></div><div class="ct"><h3>Koszulka Karkonosz</h3><span class="pr">69 zł</span></div></button></div>
+   <div class="card"><button data-lb="img/m-skaleton-1200.webp" data-cap="Koszulka Leniwiec Ska - 69 zł"><div class="im"><img src="img/m-skaleton-600.webp" width="600" height="450" loading="lazy" alt="Koszulka Leniwiec Ska"></div><div class="ct"><h3>Koszulka Leniwiec Ska</h3><span class="pr">69 zł</span></div></button></div>
+   <div class="card"><button data-lb="img/m-torba-1200.webp" data-cap="Torba z logiem Leniwca - 30 zł"><div class="im contain"><img src="img/m-torba-600.webp" width="600" height="899" loading="lazy" alt="Czarna torba z logiem Leniwca"></div><div class="ct"><h3>Torba z logiem</h3><span class="pr">30 zł</span></div></button></div>
+   <div class="card"><button data-lb="img/m-kostki-1200.webp" data-cap="Kostki gitarowe z logiem Leniwca - 5 zł"><div class="im contain"><img src="img/m-kostki-600.webp" width="600" height="810" loading="lazy" alt="Kostki gitarowe z logiem Leniwca"></div><div class="ct"><h3>Kostki gitarowe</h3><span class="pr">5 zł</span></div></button></div>
+   <div class="card"><button data-lb="img/m-zeszyt-1200.webp" data-cap="Zeszyt A5 z logiem Leniwca - 10 zł"><div class="im contain"><img src="img/m-zeszyt-600.webp" width="600" height="800" loading="lazy" alt="Zeszyt A5 z logiem Leniwca"></div><div class="ct"><h3>Zeszyt A5</h3><span class="pr">10 zł</span></div></button></div>
+  </div>
+ </div>
+ <div class="wrap order">
+  <p><b>Jak zamówić</b>Napisz na <a href="mailto:leniwiec1977@gmail.com">leniwiec1977@gmail.com</a> albo zadzwoń: <a href="tel:+48503022104">503 022 104</a>. Nie zapomnij o adresie.</p>
+  <p><b>Płatność i wysyłka</b>Płacisz z góry przelewem. Paczkomat 20 zł, przy kilku rzeczach koszt zależy od wagi. Wysyłamy też za granicę.</p>
+  <p><b>Też w sklepiku</b>Płyty CD, LP i kasety, bluzy, saszetki, naszywki haftowane i badziki.</p>
+ </div>
+</section>
+
+<section class="disco torn" id="dyskografia">
+ <div class="wrap">
+  <div class="sec-head"><h2>Dyskografia</h2></div>
+  <div class="grid">
+   <div class="rec"><div class="c"><img src="img/swiat-300.webp" width="300" height="301" loading="lazy" alt="Okładka Świat nie jest gotowy na Polskę"></div><h3>Świat nie jest gotowy na Polskę</h3><p><span class="mono">2025</span> · Mystic Production</p></div>
+   <div class="rec"><div class="c"><img src="img/p-raj.webp" width="250" height="250" loading="lazy" alt="Okładka Raj"></div><h3>Raj</h3><p><span class="mono">2016</span> · Mystic Production</p></div>
+   <div class="rec"><div class="c"><img src="img/p-rozpaczliwie.webp" width="300" height="274" loading="lazy" alt="Okładka Rozpaczliwie wolny"></div><h3>Rozpaczliwie wolny</h3><p><span class="mono">2013</span> · Piosenki Edwarda Stachury</p></div>
+   <div class="rec"><div class="c"><img src="img/p-droga.webp" width="250" height="245" loading="lazy" alt="Okładka Droga"></div><h3>Droga</h3><p><span class="mono">2011</span> · Mystic Production</p></div>
+   <div class="rec"><div class="c"><img src="img/p-reklamy.webp" width="250" height="250" loading="lazy" alt="Okładka Reklamy na niebie"></div><h3>Reklamy na niebie</h3><p><span class="mono">2008</span> · Lou &amp; Rocked Boys</p></div>
+   <div class="rec"><div class="c"><img src="img/p-crazybros.webp" width="250" height="250" loading="lazy" alt="Okładka Crazy Bros"></div><h3>Crazy Bros</h3><p><span class="mono">2004</span> · z czeską Houbą</p></div>
+   <div class="rec"><div class="c"><img src="img/p-uprzedzenia.webp" width="250" height="250" loading="lazy" alt="Okładka Uprzedzenia"></div><h3>Uprzedzenia</h3><p><span class="mono">2003</span> · Pasażer</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact torn" id="kontakt">
+ <div class="wrap grid">
+  <div>
+   <h2>Kontakt i koncerty</h2>
+   <p class="who">Zbigniew „Mucha” Muczyński</p>
+   <a class="big" href="tel:+48503022104">503 022 104</a>
+   <small>Nie odpowiada na SMS-y, lepiej zadzwonić albo napisać.</small>
+   <a class="big" href="mailto:leniwiec1977@gmail.com" style="font-size:clamp(24px,2.4vw,40px)">leniwiec1977@gmail.com</a>
+   <small>Jeśli w ciągu trzech dni nie przyjdzie odpowiedź, wyślij przypomnienie na leniwiec77@yahoo.pl.</small>
+  </div>
+  <div>
+   <h3>Dla organizatorów i prasy</h3>
+   <ul>
+    <li><a href="http://leniwiec.eu/files/leniwiecinfo.pdf" rel="noopener">Info o zespole <span>PDF</span></a></li>
+    <li><a href="http://leniwiec.eu/files/leniwiec_rider_techniczny_i_goscinnosci_2027.pdf" rel="noopener">Rider techniczny <span>PDF</span></a></li>
+   </ul>
+   <h3>Wesprzyj Leniwca</h3>
+   <ul>
+    <li><a href="https://patronite.pl/leniwiec" rel="noopener">Patronite <span>zostań patronem</span></a></li>
+    <li><a href="https://buycoffee.to/leniwiec" rel="noopener">Postaw kawę <span>buycoffee.to</span></a></li>
+   </ul>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="ftr">
+ <div class="wrap">
+  <div class="top">
+   <a class="logo" href="#top" aria-label="Leniwiec - do góry"><svg role="img" aria-label="Leniwiec" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2019 363"><path fill="currentColor" fill-rule="evenodd" d="M486 261 477 262 465 271 458 290 433 311 422 327 405 331 404 335 409 341 409 345 401 353 408 358 409 362 434 362 436 351 442 347 446 347 455 355 468 347 471 347 478 354 487 349 489 345 489 266ZM218 263 211 259 203 261 197 278 195 293 183 318 160 337 152 351 138 350 140 362 208 361 217 343 224 335 226 325 228 278ZM2016 222 2013 219 2005 219 2000 222 1992 237 1991 250 1972 261 1959 272 1944 277 1936 269 1932 269 1925 279 1926 288 1938 298 1959 296 1966 284 1979 281 2003 256 2005 251 2003 237 2008 232 2016 231ZM1751 217 1745 217 1732 226 1725 245 1708 258 1690 282 1671 286 1675 300 1667 311 1696 319 1701 309 1710 303 1721 310 1726 310 1733 304 1745 309 1750 309 1753 306 1755 299 1755 224ZM430 156 424 159 420 167 400 183 399 190 403 196 403 201 396 210 396 216 400 217 407 214 410 217 427 254 431 258 439 260 444 256 440 186 441 160 438 156ZM541 152 539 155 540 168 536 176 541 252 534 269 534 277 542 298 538 315 522 333 521 342 527 348 591 347 597 342 593 333 585 323 577 322 571 317 565 304 565 300 573 287 563 280 560 263 551 261 548 258 549 253 557 245 559 234 557 211 553 200 554 185 548 174 548 159 545 153ZM1696 112 1679 130 1667 137 1666 145 1670 156 1661 170 1662 172 1674 171 1693 209 1702 216 1709 216 1711 214 1711 200 1707 169 1707 118 1704 113ZM141 68 128 65 121 67 110 66 101 75 87 69 73 75 41 71 27 81 23 81 15 75 9 75 0 82 0 86 9 91 14 97 19 108 20 117 26 127 26 134 19 148 23 186 14 200 14 207 21 223 24 285 18 294 18 298 27 315 26 326 34 335 26 343 12 349 19 362 122 362 122 350 129 341 129 327 117 303 120 291 116 278 120 268 119 247 127 237 127 233 121 223 122 192 117 182 119 166 113 158 118 142 118 135 114 127 114 113 118 98 125 91 134 87 142 72ZM409 59 407 68 411 81 423 84 435 95 445 96 450 115 459 132 463 136 472 134 483 112 482 86 474 77 473 56 470 53 451 56 433 53 422 58ZM510 59 508 62 509 67 514 72 517 80 535 94 539 108 551 124 555 137 569 147 597 207 616 226 625 239 627 254 639 255 642 258 643 275 657 293 660 301 673 314 677 335 679 337 688 336 698 347 707 348 749 334 753 328 754 318 747 306 747 298 753 290 753 283 746 269 740 242 740 231 720 207 719 199 724 194 736 199 741 197 741 135 748 128 742 100 749 91 759 88 760 79 770 66 768 54 764 51 757 51 750 58 732 53 694 54 689 60 691 68 714 88 717 101 724 111 723 128 728 142 719 156 723 166 723 176 717 184 702 181 692 170 687 151 670 126 655 114 656 96 642 89 631 66 624 58 616 57 602 61 592 52 583 55 550 58 535 52 525 52ZM525 59 530 62 527 69 523 66ZM350 47 331 56 283 64 264 60 253 53 248 55 245 60 246 64 254 70 255 82 261 85 270 85 275 92 276 151 270 167 275 179 277 247 280 272 280 291 276 302 276 310 282 320 283 329 275 332 270 342 276 352 286 356 289 362 304 362 309 358 356 355 367 350 374 350 378 345 378 327 388 307 388 299 379 286 376 277 373 231 374 199 372 191 377 182 377 177 368 144 370 115 362 102 362 96 368 85 367 65 364 58ZM814 44 811 47 810 54 824 66 826 79 837 80 841 85 830 103 835 118 835 129 833 134 826 140 824 151 833 167 838 193 838 217 834 237 849 246 848 250 831 265 833 275 840 281 842 286 842 300 838 306 829 309 826 320 819 330 819 335 828 342 904 334 950 338 955 335 957 327 945 313 946 295 943 291 929 285 924 279 930 270 932 261 931 198 927 189 927 182 930 171 929 139 932 127 930 110 933 104 933 97 925 86 925 80 932 65 941 55 941 47 930 36 900 36 893 38 883 34 868 36 853 34 845 40 824 46ZM980 28 971 38 967 47 982 54 980 67 988 86 994 94 994 109 1000 127 1003 149 1014 178 1027 196 1028 212 1056 295 1055 312 1058 327 1061 330 1076 330 1101 326 1129 288 1131 269 1125 247 1131 215 1135 210 1152 225 1157 241 1168 253 1165 263 1168 276 1166 291 1173 310 1182 316 1190 314 1200 324 1213 332 1218 332 1227 317 1230 289 1242 256 1256 242 1256 236 1249 222 1238 218 1236 215 1242 205 1237 188 1242 182 1257 184 1266 167 1268 114 1277 103 1276 92 1280 86 1282 75 1289 66 1292 55 1304 44 1309 33 1308 30 1304 28 1243 32 1236 36 1239 45 1257 56 1262 82 1258 96 1260 110 1252 121 1244 149 1245 167 1239 174 1234 174 1221 168 1227 158 1226 148 1219 135 1210 127 1209 120 1203 112 1207 100 1203 60 1196 49 1191 34 1186 34 1176 42 1165 34 1158 34 1145 40 1143 48 1145 72 1138 86 1139 96 1135 101 1124 105 1118 116 1122 136 1114 144 1110 144 1099 122 1098 104 1089 93 1082 79 1082 71 1098 45 1098 39 1095 36 1011 35 1004 31 993 33 986 28ZM1125 170 1130 177 1128 186 1123 179ZM1118 155 1123 160 1121 165 1116 162ZM1357 26 1355 36 1368 47 1370 60 1380 60 1385 64 1384 71 1374 84 1374 89 1379 97 1380 109 1369 122 1368 130 1378 150 1381 164 1383 188 1379 218 1393 227 1392 233 1376 245 1376 253 1386 266 1386 279 1382 286 1373 291 1370 301 1364 309 1363 316 1365 320 1373 323 1441 315 1468 315 1494 319 1500 314 1501 308 1489 294 1490 277 1486 271 1469 263 1469 258 1476 246 1475 179 1471 164 1474 157 1474 116 1476 109 1474 93 1477 85 1476 75 1469 62 1477 45 1485 35 1486 29 1479 20 1472 17 1436 19 1426 14 1411 18 1398 14 1390 20 1381 21 1369 27ZM1677 13 1674 16 1677 38 1690 40 1702 53 1711 50 1714 54 1715 69 1725 88 1731 91 1739 89 1749 69 1747 40 1739 31 1739 13 1736 10 1696 10 1689 13ZM1862 4 1848 19 1848 32 1845 35 1829 37 1810 62 1807 72 1789 101 1792 117 1787 125 1787 138 1781 144 1779 150 1786 159 1786 183 1792 196 1794 221 1797 229 1805 238 1805 246 1808 249 1817 251 1821 256 1823 265 1838 278 1885 297 1894 306 1897 306 1909 297 1913 286 1907 267 1896 252 1897 235 1891 221 1892 200 1885 184 1888 162 1885 151 1887 132 1884 123 1883 45 1891 31 1904 20 1905 15 1902 10 1892 5 1888 5 1876 12 1867 4ZM1618 3 1614 3 1600 11 1555 19 1535 18 1522 10 1516 10 1512 13 1512 17 1521 25 1523 40 1535 41 1541 48 1542 107 1538 117 1538 128 1541 136 1547 238 1543 259 1548 279 1553 287 1549 289 1542 286 1538 292 1538 302 1543 308 1562 319 1577 313 1618 312 1640 305 1644 300 1644 284 1656 260 1655 254 1642 234 1640 181 1642 159 1639 146 1643 134 1640 112 1634 100 1635 69 1627 55 1634 41 1633 17 1630 12ZM1942 5 1932 18 1932 22 1947 30 1957 45 1969 55 1977 66 1981 81 1992 86 1990 95 1992 106 1999 112 2007 111 2018 98 2018 91 2010 75 2011 22 2007 8 1999 1 1987 7 1969 0 1968 8 1964 11 1957 10 1948 4Z"/></svg></a>
+   <nav aria-label="Na skróty"><a href="#koncerty">Koncerty</a><a href="#plyta">Nowa płyta</a><a href="#teledyski">Teledyski</a><a href="#sklepik">Sklepik</a><a href="https://www.facebook.com/pages/Leniwiec-official/192098340818064" rel="noopener">Facebook</a><a href="https://www.youtube.com/channel/UCgvgxQpbA0tg7o-bynoIFcQ" rel="noopener">YouTube</a><a href="https://instagram.com/leniwiec_official" rel="noopener">Instagram</a></nav>
+  </div>
+  <div class="bot">
+   <span>© 2026 Leniwiec · punk rock, reggae, ska · Jelenia Góra, od 1994</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=leniwiec.eu&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Powiększenie zdjęcia"><button class="x" aria-label="Zamknij">×</button><button class="pv" aria-label="Poprzednie">‹</button><img alt=""><p></p><button class="nx" aria-label="Następne">›</button></div>
+
+<script>
+(function(){
+var d=document,b=d.body,bu=d.getElementById('burger');
+bu.addEventListener('click',function(){var o=b.classList.toggle('menu-open');bu.setAttribute('aria-expanded',o);bu.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
+d.querySelectorAll('.nav a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){b.classList.remove('menu-open');bu.setAttribute('aria-expanded','false')})});
+// aktywna pozycja menu
+var links=[].slice.call(d.querySelectorAll('.nav a[href^="#"]')),secs=links.map(function(a){return d.querySelector(a.getAttribute('href'))});
+function act(){var y=window.scrollY+window.innerHeight*.35,on=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)on=i});links.forEach(function(a,i){a.classList.toggle('on',i===on)})}
+window.addEventListener('scroll',act,{passive:true});act();
+// fasady YouTube
+d.querySelectorAll('.yt').forEach(function(y){y.querySelector('button').addEventListener('click',function(e){if(y.dataset.moved==='1')return;var f=d.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+y.dataset.yt+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=this.getAttribute('aria-label');y.innerHTML='';y.appendChild(f)})});
+// paski: przeciaganie mysza + strzalki
+d.querySelectorAll('.strip').forEach(function(s){
+ var down=false,sx=0,sl=0,moved=false;
+ s.addEventListener('mousedown',function(e){down=true;moved=false;sx=e.pageX;sl=s.scrollLeft});
+ window.addEventListener('mousemove',function(e){if(!down)return;var dx=e.pageX-sx;if(Math.abs(dx)>6){moved=true;s.classList.add('drag')}s.scrollLeft=sl-dx});
+ window.addEventListener('mouseup',function(){if(!down)return;down=false;s.classList.remove('drag');if(moved){s.querySelectorAll('.yt').forEach(function(y){y.dataset.moved='1'});setTimeout(function(){s.querySelectorAll('.yt').forEach(function(y){y.dataset.moved=''})},50);s._mv=true;setTimeout(function(){s._mv=false},50)}});
+ s.addEventListener('click',function(e){if(s._mv){e.preventDefault();e.stopPropagation()}},true);
+ s.addEventListener('dragstart',function(e){e.preventDefault()});
+ var ar=d.querySelector('.arr[data-for="'+s.id+'"]');if(!ar)return;
+ var pv=ar.querySelector('.pv'),nx=ar.querySelector('.nx');
+ function st(){pv.disabled=s.scrollLeft<4;nx.disabled=s.scrollLeft+s.clientWidth>=s.scrollWidth-4}
+ function step(){var c=s.children[0];return c.getBoundingClientRect().width+parseFloat(getComputedStyle(s).columnGap||18)}
+ pv.addEventListener('click',function(){s.scrollBy({left:-step(),behavior:'smooth'})});
+ nx.addEventListener('click',function(){s.scrollBy({left:step(),behavior:'smooth'})});
+ s.addEventListener('scroll',st,{passive:true});window.addEventListener('resize',st);st();
+});
+// lightbox sklepiku
+var lb=d.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p'),items=[].slice.call(d.querySelectorAll('[data-lb]')),cur=0;
+function show(i){cur=(i+items.length)%items.length;var it=items[cur],sm=it.querySelector('img');li.src=sm.currentSrc||sm.src;li.alt=sm.alt;lp.textContent=it.dataset.cap+'  ('+(cur+1)+'/'+items.length+')';var big=new Image();big.onload=function(){if(items[cur]===it)li.src=big.src};setTimeout(function(){big.src=it.dataset.lb},150);lb.classList.add('on');b.style.overflow='hidden'}
+function hide(){lb.classList.remove('on');b.style.overflow=''}
+items.forEach(function(it,i){it.addEventListener('click',function(){show(i)})});
+lb.querySelector('.x').addEventListener('click',hide);lb.querySelector('.pv').addEventListener('click',function(){show(cur-1)});lb.querySelector('.nx').addEventListener('click',function(){show(cur+1)});
+lb.addEventListener('click',function(e){if(e.target===lb)hide()});
+d.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+var tx=0;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+})();
+</script>
+</body>
+</html>
