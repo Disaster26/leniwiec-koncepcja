@@ -63,6 +63,7 @@ h2{font-size:clamp(44px,6.4vw,104px)}
 .menu-open .burger span::after{transform:translateY(-8px) rotate(-45deg)}
 /* hero */
 .hero{position:relative;background:var(--ink);overflow:hidden}
+.hero-img{display:block}
 .hero-img img{width:100%;height:100%;object-fit:cover}
 .hero h1{font-size:clamp(46px,4.9vw,96px);color:#fff}
 .hero h1 small{display:block;font:600 clamp(17px,1.35vw,22px)/1.4 "Archivo",sans-serif;color:var(--bez);letter-spacing:0;margin-top:18px;max-width:34em}
@@ -79,8 +80,9 @@ h2{font-size:clamp(44px,6.4vw,104px)}
  .hero-txt>div{width:min(46%,760px);padding-block:40px}
 }
 @media (max-width:899px){
- .hero-img{height:clamp(250px,calc(100svh - var(--hdr) - 345px),118vw);position:relative}
- .hero-img img{object-position:50% 12%}
+ .hero{display:flex;flex-direction:column;min-height:calc(100svh - var(--hdr))}
+ .hero-img{flex:1 1 0;min-height:250px;position:relative}
+ .hero-img img{position:absolute;inset:0;object-position:50% 12%}
  .hero-img::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(0deg,#0B0B0B,rgba(11,11,11,0))}
  .hero-txt{position:relative;z-index:2;margin-top:-34px;padding-bottom:30px}
  .hero h1 small{margin-top:12px}
@@ -331,7 +333,7 @@ h2{font-size:clamp(44px,6.4vw,104px)}
 <section class="album torn" id="plyta">
  <div class="wrap grid">
   <div>
-   <figure class="cover"><img src="img/swiat-540.webp" width="540" height="541" loading="lazy" alt="Okładka płyty Leniwiec - Świat nie jest gotowy na Polskę"></figure>
+   <figure class="cover"><img src="img/swiat-540.webp" srcset="img/swiat-300.webp 300w, img/swiat-540.webp 540w" sizes="(max-width:980px) min(440px,92vw), 36vw" width="540" height="541" loading="lazy" alt="Okładka płyty Leniwiec - Świat nie jest gotowy na Polskę"></figure>
    <div class="full yt" data-yt="76xJJyvYWpA" data-title="Świat nie jest gotowy na Polskę - cała płyta"><button aria-label="Odtwórz całą płytę: Świat nie jest gotowy na Polskę"><img src="img/v-76xJJyvYWpA.webp" width="640" height="360" loading="lazy" alt=""><span class="play"></span></button></div>
   </div>
   <div>
@@ -484,7 +486,7 @@ d.querySelectorAll('.nav a[href^="#"]').forEach(function(a){a.addEventListener('
 // aktywna pozycja menu
 var links=[].slice.call(d.querySelectorAll('.nav a[href^="#"]')),secs=links.map(function(a){return d.querySelector(a.getAttribute('href'))});
 function act(){var y=window.scrollY+window.innerHeight*.35,on=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)on=i});links.forEach(function(a,i){a.classList.toggle('on',i===on)})}
-window.addEventListener('scroll',act,{passive:true});act();
+window.addEventListener('scroll',act,{passive:true});
 // fasady YouTube
 d.querySelectorAll('.yt').forEach(function(y){y.querySelector('button').addEventListener('click',function(e){if(y.dataset.moved==='1')return;var f=d.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+y.dataset.yt+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=this.getAttribute('aria-label');y.innerHTML='';y.appendChild(f)})});
 // paski: przeciaganie mysza + strzalki
